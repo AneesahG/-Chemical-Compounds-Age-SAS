@@ -1,0 +1,70 @@
+                                                   The Jenner System               10:41 Tuesday, December 1, 2026     1
+
+                                                   The CORR Procedure
+
+                                 5  Variables:  age      cys_acid cys      met      tyr
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     age             23   875.00000   508.67475       20125    50.00000  1700.00000
+                     cys_acid        23     1.50252     0.82304    34.55800     0.18300     2.83000
+                     cys             23     1.32661     0.15757    30.51200     1.05900     1.63500
+                     met             23     0.11548     0.02480     2.65600     0.04800     0.15800
+                     tyr             23     0.38009     0.03465     8.74200     0.31300     0.42700
+
+
+                                        Pearson Correlation Coefficients, N = 23
+                                              Prob > |r| under H0: Rho=0
+
+                                        age      cys_acid           cys           met           tyr
+
+                     age            1.00000       0.99935      -0.95663      -0.15888       0.59478
+                                                   <.0001        <.0001        0.4690        0.0028
+
+                     cys_acid       0.99935       1.00000      -0.95932      -0.15744       0.59860
+                                     <.0001                      <.0001        0.4731        0.0025
+
+                     cys           -0.95663      -0.95932       1.00000       0.20472      -0.47364
+                                     <.0001        <.0001                      0.3487        0.0224
+
+                     met           -0.15888      -0.15744       0.20472       1.00000      -0.34787
+                                     0.4690        0.4731        0.3487                      0.1038
+
+                     tyr            0.59478       0.59860      -0.47364      -0.34787       1.00000
+                                     0.0028        0.0025        0.0224        0.1038
+
+                                                   The Jenner System               10:41 Tuesday, December 1, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: age                                                 
+
+                                         Number of Observations Read        23
+                                         Number of Observations Used        23
+
+                                                  Analysis of Variance                        
+
+                                                       Sum of      Mean
+                          Source                 DF     Squares     Square   F Value    Pr > F
+                          ---------------  --------  ----------  ---------  --------  --------
+                          Model                   4     5686132    1421533   4017.97    <.0001
+                          Error                  18  6368.28094  353.79339                    
+                          Corrected Total        22     5692500                               
+
+                               Root MSE            18.80940    R-Square            0.9989
+                               Dependent Mean     875.00000    Adj R-Sq            0.9986
+                               Coeff Var            2.14965
+
+                                                  Parameter Estimates                        
+
+                          Variable         DF    Estimate  Standard Error   t Value  Pr > |t|
+                          ---------  --------  ----------  --------------  --------  --------
+                          Intercept         1  -222.18886       146.69988     -1.51    0.1472
+                          cys_acid          1   655.23688        23.09118     28.38    <.0001
+                          cys               1   174.41496       109.57577      1.59    0.1289
+                          met               1  -186.39296       188.16521     -0.99    0.3350
+                          tyr               1  -255.66481       181.94297     -1.41    0.1770
+

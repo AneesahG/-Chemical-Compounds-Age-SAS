@@ -1,0 +1,95 @@
+                                                   The Jenner System               10:41 Tuesday, December 1, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.CARPET            Observations          23
+                          Member Type          DATA                   Variables             5
+                          Engine               PARQUET                Indexes               0
+                          Created              12/01/2026 10:41:48    Deleted Observations  0
+                          Last Modified        12/01/2026 10:41:48    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Filename           /tmp/work/r_64247ace2ee6467eafa27e1a263e8e7d/work/adb247b1-b76c-469a-bd32-b1f0e6375150/carpet.parquet
+Release Created    1.5.131
+Host Created       LINUX
+Inode Number       9241529
+Access Permission  rw-r--r--
+File Size (bytes)  3906
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                              #    Variable    Type    Len
+
+                                              1    age         Num       8
+                                              3    cys         Num       8
+                                              2    cys_acid    Num       8
+                                              4    met         Num       8
+                                              5    tyr         Num       8
+
+
+                                                   The Jenner System               10:41 Tuesday, December 1, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: age                                                 
+
+                                         Number of Observations Read        23
+                                         Number of Observations Used        23
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1   5209437   5209437    226.47    <.0001
+                           Error                  21    483063     23003                    
+                           Corrected Total        22   5692500                              
+
+                               Root MSE           151.66734    R-Square            0.9151
+                               Dependent Mean     875.00000    Adj R-Sq            0.9111
+                               Coeff Var           17.33341
+
+                                                  Parameter Estimates                         
+
+                          Variable         DF     Estimate  Standard Error   t Value  Pr > |t|
+                          ---------  --------  -----------  --------------  --------  --------
+                          Intercept         1   4971.79585       274.06388     18.14    <.0001
+                          cys               1  -3088.17202       205.20982    -15.05    <.0001
+
+
+                                                   The Jenner System               10:41 Tuesday, December 1, 2026     3
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: age                                                 
+
+                                         Number of Observations Read        23
+                                         Number of Observations Used        23
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1    143701    143701      0.54    0.4690
+                           Error                  21   5548799    264229                    
+                           Corrected Total        22   5692500                              
+
+                               Root MSE           514.03164    R-Square            0.0252
+                               Dependent Mean     875.00000    Adj R-Sq           -0.0212
+                               Coeff Var           58.74647
+
+                                                  Parameter Estimates                         
+
+                          Variable         DF     Estimate  Standard Error   t Value  Pr > |t|
+                          ---------  --------  -----------  --------------  --------  --------
+                          Intercept         1   1251.28857       521.38380      2.40    0.0258
+                          met               1  -3258.52298      4418.56201     -0.74    0.4690
+

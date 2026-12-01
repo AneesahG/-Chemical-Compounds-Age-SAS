@@ -1,0 +1,28 @@
+1          libname dg '.';
+NOTE: Library DG assigned path=..
+2          /* cap input rows for the captured run */
+3          options obs=100;
+NOTE: Option OBS changed to 100.
+4
+5          /* stand-in carpet data (same columns as carpet_age.txt), generated for this bundle */
+6          data dg.carpet;
+7            input age cys_acid cys met tyr;
+8            datalines;
+32         ;
+33         run;
+NOTE: DATA DG.CARPET
+
+NOTE: Processing inline DATALINES (23 lines)
+
+NOTE: The data set DG.CARPET has 23 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+34         proc reg DATA=dg.carpet plots(only)=QQPLot;
+35         model age=cys_acid cys met tyr;
+36         ods select QQPlot;
+37         run;
+NOTE: PROC REG data=DG.CARPET
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: ./ods_output/reg_qqplot.svg
