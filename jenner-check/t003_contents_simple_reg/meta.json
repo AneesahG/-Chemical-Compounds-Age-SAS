@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_contents_simple_reg",
+  "source_file": "code.sas",
+  "source_blob_sha": "562f4fa52de083a9ae47dab2b4037d3cd86a49af",
+  "source_commit": "289fc01d49bb6f30a77ae5ea96b625685d555234",
+  "notes": "PROC CONTENTS and the two single-covariate PROC REG fits; stand-in carpet data in autoexec, run terminators added."
+}

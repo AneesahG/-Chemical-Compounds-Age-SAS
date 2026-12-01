@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-01T10:41:57.234297Z",
+  "_captured_run_id": "r_7c455596985c445e932be0ea3fa49916",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "The data set WORK.SUBSET has 23 observations and 5 variables.",
+    "PROC CORR data=WORK.SUBSET",
+    "PROC REG data=WORK.SUBSET"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,42 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* stand-in carpet data (same columns as carpet_age.txt), generated for this bundle */
+5          data work.carpet;
+6            input age cys_acid cys met tyr;
+7            datalines;
+31         ;
+32         run;
+NOTE: DATA WORK.CARPET
+
+NOTE: Processing inline DATALINES (23 lines)
+
+NOTE: The data set WORK.CARPET has 23 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+33         proc contents data = carpet;
+34         run;
+NOTE: PROC CONTENTS data=WORK.CARPET
+
+35
+36         proc reg data = carpet;
+37         model age = cys;
+38         run;
+39
+40         proc reg data = carpet;
+NOTE: PROC REG data=WORK.CARPET
+
+NOTE: PROC REG: processed 1 job(s) in batch
+41         model age = met;
+42         run;
+NOTE: PROC REG data=WORK.CARPET
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: ./ods_output/reg_diagnostics.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals.svg
+NOTE: ODS plot written: ./ods_output/reg_fitplot.svg
+NOTE: ODS plot written: ./ods_output/reg_diagnostics1.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals1.svg
+NOTE: ODS plot written: ./ods_output/reg_fitplot1.svg
